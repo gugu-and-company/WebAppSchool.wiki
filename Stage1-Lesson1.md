@@ -1,8 +1,12 @@
-:::note
+:::info
+
 未経験からWEBエンジニアへの学習ロードマップ
+
 [Backend Developer](https://roadmap.sh/backend)
 
 :::
+
+
 
 # ウェブアプリケーションってなに？
 [Webアプリケーションについて知ろう！](https://prog-8.com/docs/web-application)

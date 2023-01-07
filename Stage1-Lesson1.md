@@ -3,12 +3,11 @@
 >[Backend Developer](https://roadmap.sh/backend)
 段落。段落。段落。段落。段落。
 
-> **Warning**
-> 注意文。注意文。注意文。注意文。注意文。
+!!! Notice
+
+    コメント。コメント。コメント。コメント。
 
 段落。段落。段落。段落。段落。
-
-
 
 # ウェブアプリケーションってなに？
 [Webアプリケーションについて知ろう！](https://prog-8.com/docs/web-application)

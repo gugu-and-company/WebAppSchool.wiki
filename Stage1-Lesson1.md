@@ -1,13 +1,9 @@
->**Warning**
->未経験からWEBエンジニアへの学習ロードマップ
->[Backend Developer](https://roadmap.sh/backend)
-段落。段落。段落。段落。段落。
-
 !!! Notice
 
+>未経験からWEBエンジニアへの学習ロードマップ
+>[Backend Developer](https://roadmap.sh/backend)
     コメント。コメント。コメント。コメント。
 
-段落。段落。段落。段落。段落。
 
 # ウェブアプリケーションってなに？
 [Webアプリケーションについて知ろう！](https://prog-8.com/docs/web-application)
